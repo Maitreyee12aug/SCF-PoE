@@ -15,21 +15,7 @@ The fused output is calibrated by temperature scaling, and the least confident p
 
 The code also contains the **format audit**: a content-blind detector that tests whether real and AI-generated images can be told apart by their file format alone. All images in the benchmark are stored in a single format (224×224, JPEG quality 90), so a detector can succeed only by looking at the image content.
 
-## Repository structure
 
-```
-SCF-PoE/
-├── src/
-│   ├── dd.py           data loading, format-matched image cache, models, training, prediction
-│   └── ddstats.py      splits (grouped by photo), metrics, calibration, conformal sets, tests
-├── notebooks/
-│   └── SCF-PoE_pipeline.ipynb   the full pipeline, in run order (Google Colab)
-├── splits/             image lists of every split (see splits/README.md)
-├── tools/
-│   └── manifest_to_csv.py       writes the split files from split_manifest.json
-├── requirements.txt
-└── LICENSE
-```
 
 ## Pipeline and paper sections
 
@@ -94,8 +80,6 @@ If you use this code, please cite the paper (reference will be updated on public
 @article{ganguly2026scfpoe,
   author  = {Ganguly, Maitreyee and Dey, Paramita},
   title   = {{SCF-PoE}: A Scene--Context--Forensic Product of Experts for Reliable Detection of {AI}-Generated Disaster Images},
-  journal = {Expert Systems with Applications},
-  note    = {Under review},
   year    = {2026}
 }
 ```
