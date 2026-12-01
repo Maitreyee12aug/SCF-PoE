@@ -1,0 +1,11 @@
+torch>=2.1
+transformers>=4.40
+timm>=0.9
+scikit-learn>=1.3
+scipy
+numpy
+pillow
+matplotlib
+huggingface_hub
+ftfy
+tqdm
